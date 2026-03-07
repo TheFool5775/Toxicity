@@ -3,7 +3,7 @@
 Binary classification task using molecular descriptors to predict `Class` (Toxic vs NonToxic).
 
 ## Data
-Expected file: `data/data.csv`
+file: `data/data.csv`
 
 Target column: `Class`
 Classes observed: `NonToxic` and `Toxic`
