@@ -53,6 +53,19 @@ Classes observed: `NonToxic` and `Toxic`
 ### Model Comparison
 ![Model Comparison](reports/figures/model_comparison.png)
 
+##  Notebook
+
+All code, analysis, and visualizations are contained in a single Jupyter notebook:
+
+ **[01_Exploratory_Data_Analysis.ipynb](01_Exploratory_Data_Analysis.ipynb)**
+
+The notebook includes:
+- Data loading and exploration
+- Feature selection
+- Model training with 3 algorithms
+- Performance comparison
+- Visualizations and interpretations
+  
 ## Setup
 ```bash
 python -m venv .venv
